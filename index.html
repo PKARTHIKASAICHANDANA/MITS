@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>✨ Tech for Girls Registration 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="animated-text">Join <span class="highlight">Tech for Girls</span> 💡<br>Community</h1>
+    <form id="regForm" action="upload.php" method="POST" enctype="multipart/form-data">
+      <div class="input-box">
+        <input type="text" id="name" name="name" required />
+        <label>Name</label>
+      </div>
+      <div class="input-box">
+        <input type="tel" id="phone" name="phone" required />
+        <label>Phone Number</label>
+      </div>
+      <div class="input-box">
+        <input type="email" id="email" name="email" required />
+        <label>Email ID</label>
+      </div>
+      <div class="input-box">
+        <input type="text" id="college" name="college" required />
+        <label>College / Department</label>
+      </div>
+
+      <div class="share-section">
+        <button type="button" id="waShare" class="pulse">📤 Share on WhatsApp</button>
+        <span id="counter">Click count: 0/5</span>
+      </div>
+
+      <div class="file-upload">
+        <label for="screenshot" class="custom-file-upload">
+            📷 Choose Screenshot
+        </label>
+        <input type="file" id="screenshot" name="screenshot" accept="image/*" required />
+        <span id="file-chosen">No file chosen</span>
+      </div>
+
+      <button type="submit" class="submit-btn">🚀 Submit Registration</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
